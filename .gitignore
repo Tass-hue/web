@@ -9,3 +9,10 @@ wheels/
 # Virtual environments
 .venv
 *.sqlite3
+*.sqlite3.bak
+
+# Fichiers deposes (ordonnances)
+media/
+
+# Reglages locaux de Claude
+.claude/
